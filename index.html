@@ -1,0 +1,1130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243b">
+
+  <meta name="description" content="The International Society for the Linguistics of Constructed Languages (ISLCL) is an independent academic society dedicated to the scientific and theoretical study of constructed languages.">
+
+  <title>ISLCL | International Society for the Linguistics of Constructed Languages</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #10243b;
+      --navy-light: #193653;
+      --blue: #315879;
+      --gold: #b69a61;
+      --gold-light: #d4c29b;
+      --white: #ffffff;
+      --off-white: #f7f8fa;
+      --light-gray: #e7ebef;
+      --text: #263443;
+      --muted: #718092;
+
+      --serif: "Libre Baskerville", Georgia, serif;
+      --sans: "Source Sans 3", Arial, sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    /* Header */
+
+    header {
+      background: var(--navy);
+      color: var(--white);
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .header-inner {
+      min-height: 100px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 17px;
+    }
+
+    .brand-mark {
+      width: 49px;
+      height: 49px;
+      border: 1px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-light);
+      font-family: var(--serif);
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 16px;
+      line-height: 1.5;
+      letter-spacing: 0.2px;
+    }
+
+    .brand-subtitle {
+      font-size: 10px;
+      letter-spacing: 2px;
+      color: var(--gold-light);
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+    }
+
+    nav a {
+      font-size: 13px;
+      color: #dce3eb;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-contact {
+      padding: 10px 18px;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+    }
+
+    /* Hero */
+
+    .hero {
+      background:
+        linear-gradient(105deg, rgba(12,31,51,0.98), rgba(20,49,75,0.91)),
+        var(--navy);
+      color: var(--white);
+      padding: 120px 0 125px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 500px;
+      height: 500px;
+      border: 1px solid rgba(212,194,155,0.13);
+      border-radius: 50%;
+      right: -120px;
+      top: -180px;
+      box-shadow:
+        0 0 0 50px rgba(212,194,155,0.025),
+        0 0 0 100px rgba(212,194,155,0.02);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 5vw, 57px);
+      font-weight: 400;
+      line-height: 1.35;
+      margin-bottom: 28px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero-description {
+      color: #d5dee8;
+      font-size: 17px;
+      line-height: 1.9;
+      max-width: 680px;
+      margin-bottom: 38px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 13px 25px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      transition: 0.2s;
+    }
+
+    .button-primary {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .button-primary:hover {
+      background: var(--gold-light);
+    }
+
+    .button-outline {
+      border: 1px solid rgba(255,255,255,0.55);
+      color: var(--white);
+    }
+
+    .button-outline:hover {
+      background: rgba(255,255,255,0.1);
+    }
+
+    /* Common sections */
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 45px;
+      max-width: 700px;
+    }
+
+    .section-label {
+      color: var(--blue);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      margin-bottom: 13px;
+    }
+
+    .section-heading h2 {
+      font-family: var(--serif);
+      font-size: clamp(27px, 3vw, 37px);
+      color: var(--navy);
+      font-weight: 400;
+      line-height: 1.45;
+      margin-bottom: 18px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* About */
+
+    .about {
+      background: var(--white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 75px;
+      align-items: center;
+    }
+
+    .about-text h2 {
+      font-family: var(--serif);
+      color: var(--navy);
+      font-size: 34px;
+      font-weight: 400;
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+
+    .about-text p {
+      color: #586777;
+      font-size: 15px;
+      margin-bottom: 17px;
+    }
+
+    .about-quote {
+      background: var(--navy);
+      color: var(--white);
+      padding: 42px 38px;
+      border-left: 4px solid var(--gold);
+    }
+
+    .about-quote .quote-mark {
+      font-family: var(--serif);
+      color: var(--gold-light);
+      font-size: 43px;
+      line-height: 1;
+    }
+
+    .about-quote p {
+      font-family: var(--serif);
+      font-size: 19px;
+      line-height: 1.8;
+      margin: 18px 0;
+    }
+
+    .about-quote span {
+      font-size: 11px;
+      color: var(--gold-light);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    /* Mission */
+
+    .mission {
+      background: var(--off-white);
+    }
+
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .mission-card {
+      background: var(--white);
+      border: 1px solid var(--light-gray);
+      padding: 32px 28px;
+      border-top: 3px solid var(--gold);
+    }
+
+    .mission-number {
+      font-family: var(--serif);
+      font-size: 30px;
+      color: var(--gold);
+      margin-bottom: 17px;
+    }
+
+    .mission-card h3 {
+      font-family: var(--serif);
+      font-size: 18px;
+      color: var(--navy);
+      font-weight: 400;
+      margin-bottom: 13px;
+    }
+
+    .mission-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Research */
+
+    .research {
+      background: var(--white);
+    }
+
+    .research-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--light-gray);
+      border: 1px solid var(--light-gray);
+    }
+
+    .research-item {
+      background: var(--white);
+      padding: 32px;
+      transition: background 0.2s;
+    }
+
+    .research-item:hover {
+      background: var(--off-white);
+    }
+
+    .research-item .research-index {
+      color: var(--gold);
+      font-family: var(--serif);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .research-item h3 {
+      font-family: var(--serif);
+      font-size: 17px;
+      color: var(--navy);
+      font-weight: 400;
+      margin-bottom: 12px;
+    }
+
+    .research-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* Publications */
+
+    .publications {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .publications .section-label {
+      color: var(--gold-light);
+    }
+
+    .publications .section-heading h2 {
+      color: var(--white);
+    }
+
+    .publications .section-heading p {
+      color: #c1ccd8;
+    }
+
+    .journal-card {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 45px;
+      align-items: center;
+      padding: 42px;
+      background: rgba(255,255,255,0.055);
+      border: 1px solid rgba(255,255,255,0.16);
+    }
+
+    .journal-cover {
+      min-height: 270px;
+      background: #f5f2eb;
+      color: var(--navy);
+      padding: 25px 19px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-top: 5px solid var(--gold);
+    }
+
+    .journal-cover small {
+      font-size: 9px;
+      letter-spacing: 2px;
+    }
+
+    .journal-cover strong {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 400;
+      line-height: 1.4;
+    }
+
+    .journal-cover span {
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .journal-info .journal-label {
+      color: var(--gold-light);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .journal-info h3 {
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+
+    .journal-info p {
+      color: #c4cfda;
+      font-size: 15px;
+      margin-bottom: 22px;
+      max-width: 650px;
+    }
+
+    .journal-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .journal-features span {
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 6px 12px;
+      font-size: 11px;
+      color: #dce4ed;
+    }
+
+    /* Participation */
+
+    .participation {
+      background: var(--off-white);
+    }
+
+    .participation-inner {
+      background: var(--white);
+      padding: 50px;
+      border: 1px solid var(--light-gray);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .participation-inner h2 {
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 400;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .participation-inner p {
+      color: var(--muted);
+      font-size: 14px;
+      max-width: 600px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: #0a1929;
+      color: var(--white);
+      padding: 55px 0 25px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.13);
+    }
+
+    .footer-brand {
+      max-width: 420px;
+    }
+
+    .footer-brand h3 {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 400;
+      line-height: 1.6;
+      margin-bottom: 13px;
+    }
+
+    .footer-brand p {
+      font-size: 13px;
+      color: #aebbc9;
+    }
+
+    .footer-links h4 {
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 15px;
+    }
+
+    .footer-links a {
+      display: block;
+      color: #c1ccd8;
+      font-size: 13px;
+      margin-bottom: 9px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: #8796a6;
+      font-size: 11px;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 850px) {
+      .header-inner {
+        flex-direction: column;
+        padding: 22px 0;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px 22px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .mission-grid,
+      .research-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .journal-card {
+        grid-template-columns: 160px 1fr;
+        gap: 25px;
+      }
+
+      .participation-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .hero {
+        padding: 85px 0;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .mission-grid,
+      .research-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .journal-card {
+        grid-template-columns: 1fr;
+        padding: 25px;
+      }
+
+      .journal-cover {
+        max-width: 210px;
+      }
+
+      .participation-inner {
+        padding: 30px 25px;
+      }
+
+      .footer-top,
+      .footer-bottom {
+        flex-direction: column;
+      }
+
+      .brand-name {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+    <div class="container header-inner">
+
+      <a href="#" class="brand">
+        <div class="brand-mark">I</div>
+        <div>
+          <div class="brand-name">
+            International Society for the<br>
+            Linguistics of Constructed Languages
+          </div>
+          <div class="brand-subtitle">
+            ISLCL
+          </div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#mission">Mission</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact" class="nav-contact">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- Hero -->
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+
+          <div class="eyebrow">
+            International Academic Society
+          </div>
+
+          <h1>
+            Advancing the<br>
+            <span>Linguistics</span> of<br>
+            Constructed Languages
+          </h1>
+
+          <p class="hero-description">
+            An independent academic society dedicated to the scientific
+            and theoretical study of constructed languages.
+            Bringing together linguistic research, language creation,
+            and international academic collaboration.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#about" class="button button-primary">
+              Discover ISLCL
+            </a>
+
+            <a href="#research" class="button button-outline">
+              Explore Research
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- About -->
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+
+        <div class="about-text">
+
+          <div class="section-label">
+            About the Society
+          </div>
+
+          <h2>
+            The scientific study of
+            constructed languages.
+          </h2>
+
+          <p>
+            The International Society for the Linguistics of
+            Constructed Languages (ISLCL) is an independent academic
+            society dedicated to the scientific and theoretical study
+            of constructed languages from a linguistic perspective.
+          </p>
+
+          <p>
+            We seek to bridge the gap between formal linguistics and
+            language creation, fostering rigorous research,
+            systematic documentation, and open collaboration
+            across international boundaries.
+          </p>
+
+          <p>
+            We believe that constructed languages provide valuable
+            opportunities to investigate linguistic structures,
+            explore the possibilities of human language,
+            and deepen our understanding of language itself.
+          </p>
+
+        </div>
+
+        <div class="about-quote">
+          <div class="quote-mark">“</div>
+
+          <p>
+            Exploring the boundaries of human language capacity
+            through creation and analysis.
+          </p>
+
+          <span>
+            The spirit of ISLCL
+          </span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Mission -->
+
+    <section class="mission" id="mission">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">
+            Our Mission
+          </div>
+
+          <h2>
+            Three pillars of our work
+          </h2>
+
+          <p>
+            ISLCL works to advance the academic study and
+            development of constructed languages through
+            research, support, and international outreach.
+          </p>
+        </div>
+
+        <div class="mission-grid">
+
+          <article class="mission-card">
+            <div class="mission-number">01</div>
+
+            <h3>Academic Research</h3>
+
+            <p>
+              Promoting scientific and theoretical research
+              into constructed languages through the methods
+              and perspectives of linguistics.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <div class="mission-number">02</div>
+
+            <h3>Support for Language Creators</h3>
+
+            <p>
+              Supporting constructed-language creators and
+              encouraging the systematic documentation and
+              linguistic analysis of their work.
+            </p>
+          </article>
+
+          <article class="mission-card">
+            <div class="mission-number">03</div>
+
+            <h3>International Outreach</h3>
+
+            <p>
+              Raising awareness of constructed languages
+              and fostering international cooperation
+              within the academic and language-creation communities.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Research Areas -->
+
+    <section class="research" id="research">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">
+            Areas of Research
+          </div>
+
+          <h2>
+            A broad linguistic perspective
+          </h2>
+
+          <p>
+            Our academic interests encompass a wide range
+            of linguistic disciplines and their applications
+            to constructed languages.
+          </p>
+        </div>
+
+        <div class="research-grid">
+
+          <article class="research-item">
+            <div class="research-index">01 / PHONETICS</div>
+
+            <h3>Phonology & Phonetics</h3>
+
+            <p>
+              Sound systems, phonological typology,
+              articulatory plausibility, and prosodic structures.
+            </p>
+          </article>
+
+          <article class="research-item">
+            <div class="research-index">02 / GRAMMAR</div>
+
+            <h3>Morphology & Syntax</h3>
+
+            <p>
+              Grammatical structures, morphological systems,
+              alignment patterns, and syntactic complexity.
+            </p>
+          </article>
+
+          <article class="research-item">
+            <div class="research-index">03 / MEANING</div>
+
+            <h3>Semantics & Pragmatics</h3>
+
+            <p>
+              Lexical semantics, systems of meaning,
+              metaphor, and pragmatic markers.
+            </p>
+          </article>
+
+          <article class="research-item">
+            <div class="research-index">04 / SOCIETY</div>
+
+            <h3>Sociolinguistics & Diachrony</h3>
+
+            <p>
+              Language variation, dialect formation,
+              language change, and linguistic communities.
+            </p>
+          </article>
+
+          <article class="research-item">
+            <div class="research-index">05 / COMPUTATION</div>
+
+            <h3>Computational & Corpus Linguistics</h3>
+
+            <p>
+              Digital language resources, parsing,
+              glossing standards, and corpus development.
+            </p>
+          </article>
+
+          <article class="research-item">
+            <div class="research-index">06 / BEYOND</div>
+
+            <h3>Interdisciplinary Research</h3>
+
+            <p>
+              Other theoretical and interdisciplinary approaches to the
+             study of constructed languages.
+           </p>
+         </article>
+
+       </div>
+     </div>
+   </section>
+
+
+   <!-- Publications -->
+
+   <section class="publications" id="publications">
+     <div class="container">
+
+       <div class="section-heading">
+         <div class="section-label">
+           Publications
+         </div>
+
+         <h2>
+           Sharing research and knowledge
+         </h2>
+
+         <p>
+           ISLCL supports the dissemination of academic
+           research on constructed languages through
+           scholarly publications.
+         </p>
+       </div>
+
+       <div class="journal-card">
+
+         <div class="journal-cover">
+           <small>INTERNATIONAL SOCIETY FOR THE LINGUISTICS OF CONSTRUCTED LANGUAGES</small>
+
+           <strong>
+             Lingua<br>
+             Constructa
+           </strong>
+
+           <span>JOURNAL OF CONSTRUCTED LANGUAGE LINGUISTICS</span>
+         </div>
+
+         <div class="journal-info">
+           <div class="journal-label">
+             Official Academic Journal
+           </div>
+
+           <h3>Lingua Constructa</h3>
+
+           <p>
+             <em>Lingua Constructa</em> is the official
+             open-access academic journal of ISLCL.
+             It provides a platform for the publication
+             and exchange of scholarly work concerning
+             the linguistics of constructed languages.
+           </p>
+
+           <p>
+             The journal welcomes peer-reviewed research
+             articles, grammatical sketches, and research
+             notes covering a broad range of linguistic
+             topics.
+           </p>
+
+           <div class="journal-features">
+             <span>Open Access</span>
+             <span>Peer-Reviewed Articles</span>
+             <span>Grammatical Sketches</span>
+             <span>Research Notes</span>
+           </div>
+         </div>
+
+       </div>
+     </div>
+   </section>
+
+
+   <!-- Contact -->
+
+   <section class="participation" id="contact">
+     <div class="container">
+
+       <div class="participation-inner">
+
+         <div>
+           <div class="section-label">
+             Get in Touch
+           </div>
+
+           <h2>
+             Join the conversation.
+           </h2>
+
+           <p>
+             ISLCL welcomes academic discussion,
+             research collaboration, and inquiries
+             concerning the linguistics of constructed
+             languages. Follow our activities and
+             connect with us through our official channels.
+           </p>
+         </div>
+
+         <div class="hero-buttons">
+           <a
+             href="https://github.com/ISLCL"
+             class="button button-primary"
+             target="_blank"
+             rel="noopener noreferrer"
+           >
+             GitHub
+           </a>
+
+           <a
+             href="https://x.com/islcl_conlang"
+             class="button button-outline"
+             style="color: var(--navy); border-color: var(--navy);"
+             target="_blank"
+             rel="noopener noreferrer"
+           >
+             Follow on X
+           </a>
+         </div>
+
+       </div>
+     </div>
+   </section>
+
+ </main>
+
+
+ <!-- Footer -->
+
+ <footer>
+   <div class="container">
+
+     <div class="footer-top">
+
+       <div class="footer-brand">
+         <h3>
+           International Society for the
+           Linguistics of Constructed Languages
+         </h3>
+
+         <p>
+           Advancing the scientific study of constructed
+           languages through linguistic research,
+           academic collaboration, and international
+           exchange.
+         </p>
+       </div>
+
+       <div class="footer-links">
+         <h4>Explore</h4>
+
+         <a href="#about">About ISLCL</a>
+         <a href="#mission">Our Mission</a>
+         <a href="#research">Research Areas</a>
+         <a href="#publications">Publications</a>
+       </div>
+
+       <div class="footer-links">
+         <h4>Connect</h4>
+
+         <a
+           href="https://github.com/ISLCL"
+           target="_blank"
+           rel="noopener noreferrer"
+         >
+           GitHub
+         </a>
+
+         <a
+           href="https://x.com/islcl_conlang"
+           target="_blank"
+           rel="noopener noreferrer"
+         >
+           X
+         </a>
+       </div>
+
+     </div>
+
+     <div class="footer-bottom">
+       <span>
+         © 2026 International Society for the Linguistics of Constructed Languages.
+       </span>
+
+       <span>
+         ISLCL
+       </span>
+     </div>
+
+   </div>
+ </footer>
+
+</body>
+</html>
